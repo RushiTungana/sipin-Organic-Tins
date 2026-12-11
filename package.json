@@ -1,0 +1,29 @@
+{
+  "name": "sipin-elitepass",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "gsap": "^3.12.5",
+    "lenis": "^1.1.20",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.171.0",
+    "zustand": "^5.0.2",
+    "bootstrap": "^5.3.3",
+    "@react-three/fiber": "^8.17.10",
+    "@react-three/drei": "^9.120.4",
+    "jspdf": "^2.5.2"
+  },
+  "devDependencies": {
+    "vite": "4.5.14"
+  },
+  "description": "SipZone \u2014 immersive organic fruit juice storefront"
+}
