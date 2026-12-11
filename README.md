@@ -1,4 +1,4 @@
-# 🥤 SIPIN ELITEPASS
+# 🥤 SIP IN 
 ## Premium Organic Drinks – E-Commerce Web Application
 
 <p align="center">
