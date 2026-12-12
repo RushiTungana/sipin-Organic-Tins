@@ -1,0 +1,10 @@
+SIPIN ELITEPASS — DEPLOYMENT EDITION
+
+Open this folder in VS Code. In the terminal run:
+  npm install
+  npm run dev
+
+Build for deployment:
+  npm run build
+
+Read README.md for demo credentials, feature notes, GitHub and Vercel deployment steps, and important demo limitations.

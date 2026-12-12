@@ -1,0 +1,36 @@
+SIPIN ELITEPASS - COMPLETE GITHUB UPLOAD PACKAGE
+LOCALSTORAGE ONLY - NO SUPABASE - NO SQL - NO EXTERNAL DATABASE
+
+IMPORTANT
+This ZIP contains the COMPLETE project. Its contents are at the ZIP root:
+index.html, package.json, vite.config.js, vercel.json, src/, public/, etc.
+Do not upload the outer folder as a nested folder. Upload the CONTENTS of this ZIP to the root of your existing GitHub repository.
+
+REPLACE THE REPOSITORY CONTENTS
+1. Download this ZIP and extract it.
+2. Open your existing GitHub repository: RushiTungana/sipin-Organic-Tins.
+3. If you want a clean replacement, first download a backup of the current repository.
+4. Remove the old tracked project files from the repository (do not delete the GitHub repository itself).
+5. Upload all extracted files and folders from this ZIP directly to the repository root.
+6. Ensure index.html and package.json are visible at the repository root, not inside another SipZone folder.
+7. Do NOT upload node_modules or dist. They are generated locally/build-time folders.
+8. Commit the changes to the same main branch.
+
+VERCEL
+Keep the existing Vercel project connected to this same GitHub repository and main branch. Vercel should build the new commit and keep the existing domain attached. Build command: npm run build. Output directory: dist.
+No VITE_SUPABASE_* environment variables are required. You may remove the two old Supabase variables from Vercel after confirming no other branch uses them.
+
+LOCAL TEST (OPTIONAL)
+Run in the project root:
+  npm install
+  npm run build
+
+ADMIN DEMO LOGIN
+Email: Rushi@sipin.com
+Password: Admin@123
+All other newly registered accounts are customers.
+
+IMPORTANT LIMITATIONS
+This is a browser-only demo. Cart, user records, order history, tracking records and admin views use browser LocalStorage. Data is only available in the same browser profile on the same device. Orders placed by other visitors/devices cannot be seen by the admin. The fixed admin credential is not secure production authentication. Checkout is a simulation and does not charge a real payment method.
+
+Before replacing the live repository, retain a backup. After the commit, inspect the Vercel deployment build log. If the build fails, use Vercel's previous deployment rollback rather than leaving the site broken.
